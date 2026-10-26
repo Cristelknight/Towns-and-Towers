@@ -17,3 +17,11 @@ Done?
 
 loot table:
 `minecraft:chests/village/village_leatherworker`
+
+Fixed: replaced with `minecraft:chests/village/village_tannery` in:
+- village/exclusives/iberian/professions_misc/iberian_leatherworker_1.nbt
+- village/swamp_boat/houses/swamp_leatherworker_1.nbt
+
+Also fixed missing `kaisyn:village/village_birch_forest_house` in
+village/birch_forest_romanian/houses/birch_forest_small_house_6.nbt;
+uses `minecraft:chests/village/village_plains_house`, like the neighboring houses.
