@@ -4,6 +4,10 @@ towns_and_towers:exclusives/village_swedish
 
 grass errors
 
+Removed `minecraft:in_square` from kaisyn:patch_grass and
+kaisyn:patch_tall_grass. In 26.3+ it added 0..15 blocks to the jigsaw origin before the
+horizontal -7..7 offset, allowing attempts two chunks away.
+
 # 2
 towns_and_towers:village_sunflower_plains
 
