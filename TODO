@@ -25,3 +25,10 @@ Fixed: replaced with `minecraft:chests/village/village_tannery` in:
 Also fixed missing `kaisyn:village/village_birch_forest_house` in
 village/birch_forest_romanian/houses/birch_forest_small_house_6.nbt;
 uses `minecraft:chests/village/village_plains_house`, like the neighboring houses.
+
+# 4
+Swiss shepherd house missing villager pool
+
+Fixed: village/meadow_swiss/houses/meadow_shepherd_1.nbt, jigsaw at local [9, 0, 6]
+(blocks[1002]): changed pool `kaisyn:village/meadow_swiss/villagers` to
+`minecraft:village/plains/villagers`
