@@ -1,3 +1,9 @@
+## 1.13.13
+- fixed duped armor stands in sunflower plains village
+- fixed missing loot tables in the Iberian and swamp leatherworkers and birch forest small house 6
+- fixed the Swiss shepherd house villager connector pointing to a missing pool
+- removed extra chunk-wide grass spreading from village decorations to prevent out-of-range worldgen reads and writes
+
 ## 1.13.12
 - updated to 26.3
 - added regions_unexplored:poppy_fields to flower forest outpost tag (if RU ever gets updated to 26.3)
